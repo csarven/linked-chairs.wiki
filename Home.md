@@ -9,4 +9,7 @@
 
 [EasyChair](http://easychair.org)
 
+### Document Core Functionalities
+This doesn't have to be extensive or complete.
+
 ### Use Cases
