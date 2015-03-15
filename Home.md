@@ -1,15 +1,22 @@
 ## Process
-(ToDo: probably should move this to the wiki)
+Before we write or use a single line of code, we should figure out what we are dealing with. Consider the possibility that there is no real problem to solve, or that it would be simpler to improve an existing system.
 
-### Document Existing Systems
+### Problem Space
+What are we dealing with?
+* Foo
+* Bar
+* Baz
 
-[Precision Conference](http://precisionconference.com/)
+### Existing Systems
+What's out there? What's good about them? What's missing?
 
-[START V2](http://softconf.com/)
+#### Out in the wild
+* [Precision Conference](http://precisionconference.com/)
+* [START V2](http://softconf.com/)
+* [EasyChair](http://easychair.org)
 
-[EasyChair](http://easychair.org)
-
-### Document Core Functionalities
-This doesn't have to be extensive or complete.
+#### Core Functionalities and Best Features
+* Foo
 
 ### Use Cases
+* Foo
